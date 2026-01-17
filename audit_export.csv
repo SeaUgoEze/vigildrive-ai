@@ -1,0 +1,4 @@
+timestamp,action,user
+2026-01-16T22:16:33.961310,Application started,Driver
+2026-01-16T22:18:16.093678,Monitoring started,Driver
+2026-01-16T22:19:01.393062,Monitoring stopped,Driver

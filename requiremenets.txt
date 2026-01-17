@@ -1,0 +1,20 @@
+# VigilDrive AI - Requirements
+# Person A: Computer Vision Module
+
+# Core computer vision
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+
+# Math and data processing
+numpy==1.24.3
+
+# For Person B and C integration
+streamlit==1.29.0
+pandas==2.1.4
+matplotlib==3.8.2
+
+# Audio alerts (for Person B)
+playsound==1.3.0
+
+# Optional: For better performance
+# opencv-contrib-python==4.8.1.78
