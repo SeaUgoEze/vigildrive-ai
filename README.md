@@ -246,7 +246,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-**Sean Ezeocha** - Governance & Integration (Person C)
+**Sean Ezeocha** - Governance & Integration
 - GitHub: [@SeaUgoEze](https://github.com/SeaUgoEze)
 - LinkedIn: https://www.linkedin.com/in/sean-ezeocha-424382276/
 
