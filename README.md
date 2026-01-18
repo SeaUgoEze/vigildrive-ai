@@ -97,7 +97,7 @@ Drowsy driving causes **100,000+ crashes annually** in the US alone, resulting i
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/vigildrive-ai.git
+git clone https://github.com/SeaUgoEze/vigildrive-ai.git
 cd vigildrive-ai
 ```
 
@@ -211,7 +211,7 @@ This project was built for the **IBM Responsible AI Track** at KingsHacks 2026, 
 - **Track:** IBM Responsible AI & Data Governance
 - **Duration:** 24 hours
 - **Team:** The gerians and sponchi
-- **Members:** Sean Ezeocha, Awwal Ahmed and Henrique Sponchiado
+- **Members:** Sean Ezeocha, Awwal Ahmed and Henrique Sponchiado   
 
 ---
 
