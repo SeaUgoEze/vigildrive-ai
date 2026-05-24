@@ -267,7 +267,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Backboard.io** CEO for industry insights
 - **OpenCV** and **MediaPipe** teams for amazing tools
 
----a
+---
 
 ## 📧 Contact
 
